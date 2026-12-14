@@ -1,0 +1,1162 @@
+
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlBashawat Store - Home</title>
+    
+    <!-- Bootstrap CSS with RTL support for Arabic -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css">
+        
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- Additional CSS for specific pages -->
+    
+    <style>
+        /* Make navbar font bold */
+        .navbar-nav .nav-link {
+            font-weight: 600 !important;
+            font-size: 1.1rem;
+        }
+        
+        /* Make dropdown items bold as well */
+        .dropdown-menu .dropdown-item {
+            font-weight: 500;
+        }
+        
+        /* Make active nav link even bolder */
+        .navbar-nav .nav-link.active {
+            font-weight: 700 !important;
+        }
+    </style>
+</head>
+<body class="arabic">
+    <!-- Header -->
+    <header class="sticky-top">
+        <!-- Top Bar with contact info and social media -->
+        <div class="top-bar bg-dark text-light py-2">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <div class="contact-info">
+                            <a href="mailto:care@bashawat.com.sa" class="text-light me-3">
+                                <i class="fas fa-envelope me-1"></i> care@bashawat.com.sa                            </a>
+                            <a href="https://wa.me/966-12-657-6746" class="text-light">
+                                <i class="fab fa-whatsapp me-1"></i> 966-12-657-6746                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="social-media text-end">
+                            <a href="https://www.snapchat.com/add/bashawat.jeddah" class="text-light me-2"><i class="fab fa-snapchat"></i></a>
+                            <a href="https://www.tiktok.com/@albashawat.jeddahh" class="text-light me-2"><i class="fab fa-tiktok"></i></a>
+                            <!-- <a href="#" class="text-light me-2"><i class="fab fa-facebook-f"></i></a> -->
+                            <a href="https://www.instagram.com/albashawat.jeddah" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                            <!-- <a href="#" class="text-light me-2"><i class="fab fa-twitter"></i></a> -->
+                            <a href="#" class="text-light language-switch">
+                                                                <a href="?lang=en" class="text-light">English</a>
+                                                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Navigation Bar -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="index.php">
+                    <img src="assets/images/logo.png" alt="AlBashawatStore" height="50">
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.php">
+                                الرئيسية                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="products.php">
+                                المنتجات                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+                                الأقسام                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="category.php?id=07">الباشوات العاب اطفال</a></li><li><a class="dropdown-item" href="category.php?id=53">الباشوات العناية بالحيوانات</a></li><li><a class="dropdown-item" href="category.php?id=47">الباشوات الكترونيات و ادوات كهربائية</a></li><li><a class="dropdown-item" href="category.php?id=06">الباشوات تجميل و عناية شخصية</a></li><li><a class="dropdown-item" href="category.php?id=42">الباشوات رمضانيات</a></li><li><a class="dropdown-item" href="category.php?id=05">الباشوات قرطاسية</a></li><li><a class="dropdown-item" href="category.php?id=15">الباشوات لوازم طبية و معقمات</a></li><li><a class="dropdown-item" href="category.php?id=46">الباشوات مستلزمات اطفال</a></li><li><a class="dropdown-item" href="category.php?id=01">الباشوات منزلية</a></li><li><a class="dropdown-item" href="category.php?id=02">الباشوات منظفات وأدوات نظافة</a></li><li><a class="dropdown-item" href="category.php?id=54">الباشوات مواد غذائية</a></li><li><a class="dropdown-item" href="category.php?id=52">الباشوات ورقيات و بلاستيك استهلاكية</a></li><li><a class="dropdown-item" href="category.php?id=45">لوازم رحلات الباشوات</a></li>                            </ul>
+                        </li>
+                        <!-- Suppliers navigation link -->
+                        <li class="nav-item">
+                            <a class="nav-link " href="supplier_submission.php">
+                                الموردون                            </a>
+                        </li>
+                        <!-- Careers navigation link -->
+                        <li class="nav-item">
+                            <a class="nav-link " href="careers.php">
+                                وظائف                            </a>
+                        </li>
+                        <!-- Our Team navigation link -->
+                        <!--
+                        <li class="nav-item">
+                            <a class="nav-link " href="our_team.php">
+                                فريقنا                            </a>
+                        </li>
+                        -->
+                        <li class="nav-item">
+                            <a class="nav-link " href="about.php">
+                                من نحن                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="contact.php">
+                                اتصل بنا                            </a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Search Form -->
+                    <form class="d-flex me-2" action="products.php" method="GET">
+                        <input class="form-control form-control-sm" type="search" name="q" placeholder="بحث" style="width: 120px;">
+                        <button class="btn btn-sm btn-outline-primary" type="submit">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- User and Cart -->
+                    <div class="d-flex align-items-center">
+                        <div class="dropdown me-3">
+                            <a href="#" class="text-dark" id="userDropdown" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-user"></i>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end">
+                                                                    <li><a class="dropdown-item" href="login.php">تسجيل الدخول</a></li>
+                                    <li><a class="dropdown-item" href="register.php">التسجيل</a></li>
+                                                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content Container -->
+    <main class="container py-4">
+         
+<!-- Hero Carousel Banner -->
+<section class="hero-banner mb-5">
+    <div id="homeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="8000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="4"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="5"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="6"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="7"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="8"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="9"></button>
+            <button type="button" data-bs-target="#homeCarousel" data-bs-slide-to="10"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="background-image: url('assets/images/showroom1.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;" >مرحباً بكم في متجر الباشاوات - وجهتكم الأولى للمنتجات المنزلية بأسعار مناسبة</h2>
+                    <p>منذ 2003</p>
+                    <a href="products.php" class="btn btn-primary">تسوق الآن</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom2.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;" >أقسامنا</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#categories" class="btn btn-primary">عرض الكل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom3.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">الأكثر مبيعاً</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#top-sales" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom4.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">مرحباً بكم في متجر الباشاوات - وجهتكم الأولى للمنتجات المنزلية بأسعار مناسبة</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="products.php" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom5.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">مرحباً بكم في متجر الباشاوات - وجهتكم الأولى للمنتجات المنزلية بأسعار مناسبة</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="products.php" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom6.jpg'); filter: brightness(1.2); transform: scale(1.2);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">الأكثر مبيعاً</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#top-sales" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom7.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">أقسامنا</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#top-sales" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom8.jpg'); filter: brightness(1.2); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">الأكثر مبيعاً</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#top-sales" class="btn btn-primary">عرض التفاصيل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom10.jpg'); filter: brightness(1.0); transform: scale(0.9);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;" >أقسامنا</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#categories" class="btn btn-primary">عرض الكل</a>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('assets/images/showroom14.jpg'); filter: brightness(1.0); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;" >أقسامنا</h2>
+                    <p>تصفح المنتجات</p>
+                    <a href="#categories" class="btn btn-primary">عرض الكل</a>
+                </div>
+            </div>
+            <!-- Eid Adha Announcement Section 
+            <div class="carousel-item" style="background-image: url('assets/images/EidAdha2025.png'); filter: brightness(1.0); transform: scale(1.0);">
+                <div class="carousel-caption">
+                    <h2 style="color: white;">عيد الأضحى المبارك</h2>
+                    <h3 style="color: white;">Eid Adha Mubarak</h3>
+                    <p style="color: white; font-size: 1.1em;">Showroom Timing</p>
+                    <p style="color: white;">Special Eid Offers Available</p>
+                    <a href="products.php" class="btn btn-primary">View Eid Offers</a>
+                </div>
+            </div>
+            -->
+
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#homeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#homeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</section>
+
+<!-- Ramadan Announcement Section 
+<section id="ramadan-announcement" class="py-5 mb-5" style="background: linear-gradient(135deg, #1e3c72, #2a5298); position: relative; overflow: hidden;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-8 mx-auto text-center">
+                <div class="ramadan-content" style="position: relative; z-index: 2;">
+                    <h2 class="display-4 text-white mb-3" style="font-weight: bold; text-shadow: 2px 2px 4px rgba(0,0,0,0.3);">
+                        🌙 رمضان كريم 🌙
+                    </h2>
+                    <h3 class="text-white mb-4" style="font-size: 2rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.3);">
+                        Ramadan Kareem
+                    </h3>
+                    <div class="ramadan-timing bg-white bg-opacity-90 rounded-lg p-4 mb-4 mx-auto" style="max-width: 700px; box-shadow: 0 8px 25px rgba(0,0,0,0.1);">
+                        <h4 class="text-primary mb-3">
+                            <i class="fas fa-clock me-2"></i>أوقات الدوام في رمضان
+                        </h4>
+                        <h5 class="text-secondary mb-3">Ramadan Working Hours</h5>
+                        <div class="timing-details">
+                            <div class="day-timing mb-3 p-2 border-bottom">
+                                <p class="mb-1 text-dark" style="font-size: 1.1rem; font-weight: 600;">
+                                    <i class="fas fa-calendar-day me-2 text-warning"></i>السبت - الخميس: <span class="text-primary" dir="ltr">1:00 PM - 5:30 PM</span> & <span class="text-primary" dir="ltr">9:00 PM - 2:30 AM</span>
+                                </p>
+                                <p class="mb-0 text-muted" style="font-size: 0.95rem;">
+                                    Before Maghrib: 1:00 PM to 5:30 PM | After Taraweeh: 9:00 PM to 2:30 AM
+                                </p>
+                            </div>
+                            <div class="day-timing mb-3 p-2">
+                                <p class="mb-1 text-dark" style="font-size: 1.1rem; font-weight: 600;">
+                                    <i class="fas fa-calendar-day me-2 text-success"></i>الجمعة: <span class="text-primary" dir="ltr">2:00 PM - 5:30 PM</span> & <span class="text-primary" dir="ltr">9:00 PM - 2:30 AM</span>
+                                </p>
+                                <p class="mb-0 text-muted" style="font-size: 0.95rem;">
+                                    Friday: 2:00 PM to 5:30 PM | Evening: 9:00 PM to 2:30 AM
+                                </p>
+                            </div>
+                            <div class="text-center mt-3 p-2 bg-warning bg-opacity-10 rounded">
+                                <p class="mb-0 text-dark" style="font-weight: 600; font-size: 1.1rem;">
+                                    تقبل الله صيامكم وقيامكم
+                                </p>
+                                <p class="mb-0 text-muted" style="font-size: 0.9rem;">
+                                    May Allah accept your fasting and prayers
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div style="position: absolute; top: -50px; left: -50px; width: 200px; height: 200px; background: rgba(255,255,255,0.05); border-radius: 50%; z-index: 1;"></div>
+    <div style="position: absolute; bottom: -100px; right: -100px; width: 300px; height: 300px; background: rgba(255,255,255,0.05); border-radius: 50%; z-index: 1;"></div>
+    <div style="position: absolute; top: 10%; right: 10%; font-size: 100px; color: rgba(255,255,255,0.1); transform: rotate(15deg);">🌙</div>
+    <div style="position: absolute; bottom: 10%; left: 10%; font-size: 80px; color: rgba(255,255,255,0.1); transform: rotate(-15deg);">⭐</div>
+</section>
+-->
+
+
+<!-- Eid Al-Adha Mubarak Announcement Section
+<section id="eid-adha-announcement" class="py-5 mb-5" style="background: linear-gradient(135deg, #1a5c2e, #2a7a4a, #b8860b); position: relative; overflow: hidden;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-11 mx-auto text-center">
+                <div class="eid-content" style="position: relative; z-index: 2;">
+                    
+                    <h2 class="display-4 text-white mb-2" style="font-weight: bold; text-shadow: 2px 2px 6px rgba(0,0,0,0.4);">
+                        🕌 عيد الأضحى المبارك 🕌
+                    </h2>
+                    <h3 class="text-white mb-4" style="font-size: 2rem; text-shadow: 1px 1px 3px rgba(0,0,0,0.3);">
+                        Eid Al-Adha Mubarak
+                    </h3>
+                    <div class="eid-timing bg-white rounded-4 p-4 mb-4 mx-auto" style="max-width: 1050px; box-shadow: 0 10px 40px rgba(0,0,0,0.2);">
+                        <h4 class="mb-1" style="color: #1a5c2e;">
+                            <i class="fas fa-clock me-2"></i>أوقات الدوام لعيد الأضحى المبارك
+                        </h4>
+                        <h5 class="text-secondary mb-4">Eid Al-Adha Working Hours</h5>
+
+                        <div class="row g-3">
+                            
+                            
+                            <div class="col-lg col-md-4 col-sm-6">
+                                <div class="eid-day-card text-center p-3 rounded-3" style="background: linear-gradient(135deg, #fff8e1, #ffecb3); border: 2px solid #b8860b; min-height: 220px; display: flex; flex-direction: column; justify-content: center;">
+                                    <div class="mb-2">
+                                        <span class="badge rounded-pill px-3 py-2" style="background: #b8860b; font-size: 0.85rem;">يوم الوقفة</span>
+                                    </div>
+                                    <h6 class="mb-1" style="color: #b8860b; font-weight: 700;">Arafah Day</h6>
+                                    <p class="mb-1 text-muted" style="font-size: 0.8rem;">الثلاثاء / Tuesday</p>
+                                    <div class="my-2">
+                                        <i class="fas fa-kaaba fa-2x" style="color: #b8860b;"></i>
+                                    </div>
+                                    <p class="mb-1 fw-bold" style="color: #1a5c2e; font-size: 1rem;" dir="ltr">9:00 AM – 1:00 AM</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.85rem;">من ٩ صباحاً حتى ١ ليلاً</p>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-lg col-md-4 col-sm-6">
+                                <div class="eid-day-card text-center p-3 rounded-3" style="background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border: 2px solid #1a5c2e; min-height: 220px; display: flex; flex-direction: column; justify-content: center;">
+                                    <div class="mb-2">
+                                        <span class="badge rounded-pill px-3 py-2" style="background: #1a5c2e; font-size: 0.85rem;">أول يوم العيد</span>
+                                    </div>
+                                    <h6 class="mb-1" style="color: #1a5c2e; font-weight: 700;">1st Day of Eid</h6>
+                                    <p class="mb-1 text-muted" style="font-size: 0.8rem;">الأربعاء / Wednesday</p>
+                                    <div class="my-2">
+                                        <i class="fas fa-moon fa-2x" style="color: #1a5c2e;"></i>
+                                    </div>
+                                    <p class="mb-1 fw-bold" style="color: #1a5c2e; font-size: 1rem;" dir="ltr">2:30 PM – 1:00 AM</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.85rem;">من ٢:٣٠ بعد الظهر حتى ١ ليلاً</p>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-lg col-md-4 col-sm-6">
+                                <div class="eid-day-card text-center p-3 rounded-3" style="background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border: 2px solid #1a5c2e; min-height: 220px; display: flex; flex-direction: column; justify-content: center;">
+                                    <div class="mb-2">
+                                        <span class="badge rounded-pill px-3 py-2" style="background: #1a5c2e; font-size: 0.85rem;">ثاني أيام العيد</span>
+                                    </div>
+                                    <h6 class="mb-1" style="color: #1a5c2e; font-weight: 700;">2nd Day of Eid</h6>
+                                    <p class="mb-1 text-muted" style="font-size: 0.8rem;">الخميس / Thursday</p>
+                                    <div class="my-2">
+                                        <i class="fas fa-store fa-2x" style="color: #1a5c2e;"></i>
+                                    </div>
+                                    <p class="mb-1 fw-bold" style="color: #1a5c2e; font-size: 1rem;" dir="ltr">2:30 PM – 1:00 AM</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.85rem;">من ٢:٣٠ بعد الظهر حتى ١ ليلاً</p>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-lg col-md-4 col-sm-6">
+                                <div class="eid-day-card text-center p-3 rounded-3" style="background: linear-gradient(135deg, #e8f5e9, #c8e6c9); border: 2px solid #1a5c2e; min-height: 220px; display: flex; flex-direction: column; justify-content: center;">
+                                    <div class="mb-2">
+                                        <span class="badge rounded-pill px-3 py-2" style="background: #1a5c2e; font-size: 0.85rem;">ثالث أيام العيد</span>
+                                    </div>
+                                    <h6 class="mb-1" style="color: #1a5c2e; font-weight: 700;">3rd Day of Eid</h6>
+                                    <p class="mb-1 text-muted" style="font-size: 0.8rem;">الجمعة / Friday</p>
+                                    <div class="my-2">
+                                        <i class="fas fa-store fa-2x" style="color: #1a5c2e;"></i>
+                                    </div>
+                                    <p class="mb-1 fw-bold" style="color: #1a5c2e; font-size: 1rem;" dir="ltr">4:30 PM – 1:00 AM</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.85rem;">من ٤:٣٠ بعد الظهر حتى ١ ليلاً</p>
+                                </div>
+                            </div>
+
+                            
+                            <div class="col-lg col-md-4 col-sm-6">
+                                <div class="eid-day-card text-center p-3 rounded-3" style="background: linear-gradient(135deg, #e3f2fd, #bbdefb); border: 2px solid #1565c0; min-height: 220px; display: flex; flex-direction: column; justify-content: center;">
+                                    <div class="mb-2">
+                                        <span class="badge rounded-pill px-3 py-2" style="background: #1565c0; font-size: 0.85rem;">الدوام الطبيعي</span>
+                                    </div>
+                                    <h6 class="mb-1" style="color: #1565c0; font-weight: 700;">Normal Hours</h6>
+                                    <p class="mb-1 text-muted" style="font-size: 0.8rem;">السبت / Saturday</p>
+                                    <div class="my-2">
+                                        <i class="fas fa-business-time fa-2x" style="color: #1565c0;"></i>
+                                    </div>
+                                    <p class="mb-1 fw-bold" style="color: #1565c0; font-size: 1rem;" dir="ltr">9:00 AM – 1:00 AM</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.85rem;">من ٩ صباحاً حتى ١ ليلاً</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        
+                        <div class="text-center mt-4 p-3 rounded-3" style="background: linear-gradient(135deg, #fffbe6, #fff3cd);">
+                            <p class="mb-1 fw-bold" style="color: #b8860b; font-size: 1.25rem;">
+                                <i class="fas fa-star me-1"></i> كل عام وأنتم بخير <i class="fas fa-star ms-1"></i>
+                            </p>
+                            <p class="mb-1" style="color: #b8860b; font-size: 1.05rem;">
+                                تقبل الله منا ومنكم صالح الأعمال
+                            </p>
+                            <p class="mb-0 text-muted" style="font-size: 0.95rem;">
+                                Wishing you a blessed Eid Al-Adha — May Allah accept our good deeds
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    
+    <div style="position: absolute; top: -60px; left: -60px; width: 220px; height: 220px; background: rgba(255,255,255,0.06); border-radius: 50%; z-index: 1;"></div>
+    <div style="position: absolute; bottom: -110px; right: -110px; width: 320px; height: 320px; background: rgba(255,255,255,0.06); border-radius: 50%; z-index: 1;"></div>
+    <div class="eid-float-icon" style="position: absolute; top: 8%; right: 8%; font-size: 110px; color: rgba(255,255,255,0.1);">🕌</div>
+    <div class="eid-float-icon" style="position: absolute; bottom: 8%; left: 8%; font-size: 90px; color: rgba(255,255,255,0.1);">⭐</div>
+    <div class="eid-float-icon" style="position: absolute; top: 50%; left: 3%; font-size: 60px; color: rgba(255,255,255,0.08);">🌙</div>
+    <div class="eid-float-icon" style="position: absolute; top: 20%; right: 3%; font-size: 50px; color: rgba(255,255,255,0.08);">✨</div>
+</section>
+
+ -->
+
+
+
+<!-- CSS Animation for floating elements -->
+<style>
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-20px); }
+    }
+    
+    .ramadan-content h2, .ramadan-content h3 {
+        animation: fadeInUp 1s ease-out;
+    }
+    
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    .ramadan-timing {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .ramadan-timing:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 35px rgba(0,0,0,0.15) !important;
+    }
+
+    /* Eid Al-Adha Section Styles */
+    .eid-content h2, .eid-content h3 {
+        animation: fadeInUp 1s ease-out;
+    }
+
+    .eid-timing {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .eid-timing:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 14px 45px rgba(0,0,0,0.2) !important;
+    }
+
+    .eid-day-card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .eid-day-card:hover {
+        transform: translateY(-6px) scale(1.02);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    .eid-float-icon {
+        animation: eidFloat 4s ease-in-out infinite;
+    }
+
+    @keyframes eidFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-18px); }
+    }
+
+    @media (max-width: 768px) {
+        #eid-adha-announcement .display-4 {
+            font-size: 1.8rem;
+        }
+        #eid-adha-announcement h3 {
+            font-size: 1.3rem !important;
+        }
+        .eid-day-card {
+            min-height: auto !important;
+        }
+        .eid-float-icon {
+            display: none;
+        }
+    }
+</style>
+
+<!-- Top Sales Section -->
+<section id="top-sales" class="mb-5">
+    <div class="container">
+        <h2 class="text-center mb-4">الأكثر مبيعاً</h2>
+        
+        <div class="product-slider">
+                                <div class="card product-card">
+                        <img src="prodimgs/TMITM_1020201_01_540464.JPG" class="card-img-top" alt=" مناديل أونو مطبخ 45سم" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title"> مناديل أونو مطبخ 45سم</h5>
+                            <p class="card-text">مناديل أونو مطبخ 21*28سم 45 شيت  3*8</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1020201" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1049013_02_323088.JPG" class="card-img-top" alt=" أكياس نفايات 55جالون" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title"> أكياس نفايات 55جالون</h5>
+                            <p class="card-text">أكياس نفايات / 55 جالون / 1.400كجم</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1049013" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1084429_02_213733.JPG" class="card-img-top" alt="مفارش سفرة" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">مفارش سفرة</h5>
+                            <p class="card-text">مفارش سفرة ملون 1*5*20 ربطة</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1084429" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1084987_198120.JPG" class="card-img-top" alt="أكياس نايلون" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">أكياس نايلون</h5>
+                            <p class="card-text">أكياس نايلون لحفظ الطعام مقاس 8*50 ...</p>
+                            <p class="product-price">3.45 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1084987" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1084988_01_323042.JPG" class="card-img-top" alt=" أكياس نايلون مقاس 10" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title"> أكياس نايلون مقاس 10</h5>
+                            <p class="card-text">أكياس نايلون لحفظ الطعام مقاس 10*50...</p>
+                            <p class="product-price">3.45 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1084988" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1107456_01_280324.JPG" class="card-img-top" alt="الكلاين بطارين AA" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">الكلاين بطارين AA</h5>
+                            <p class="card-text"></p>
+                            <p class="product-price">9.20 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1107456" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1114988_01_280322.JPG" class="card-img-top" alt="بطاريات الكلاين صغير" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">بطاريات الكلاين صغير</h5>
+                            <p class="card-text"></p>
+                            <p class="product-price">9.20 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1114988" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1123967_03_211885.JPG" class="card-img-top" alt="مناشف ورقية سانيتا" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">مناشف ورقية سانيتا</h5>
+                            <p class="card-text">مناشف ورقية سانيتا   80 منديل معطر�...</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1123967" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1127013_13_270994.JPG" class="card-img-top" alt="هاربيك منظف المراحيض 495مل" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">هاربيك منظف المراحيض 495مل</h5>
+                            <p class="card-text">هاربيك منظف المراحيض 495 مل مشكل ر�...</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1127013" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1140024_01_211901.JPG" class="card-img-top" alt="اكياس سندوتش" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">اكياس سندوتش</h5>
+                            <p class="card-text">اكياس سندوتش لاطفال اورنكس</p>
+                            <p class="product-price">7.95 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1140024" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1145841_01_609357.JPG" class="card-img-top" alt="مساحة مع فرشة ركس 45سم" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">مساحة مع فرشة ركس 45سم</h5>
+                            <p class="card-text">مساحة مع فرشةركس صغير 405*45سم</p>
+                            <p class="product-price">8.05 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1145841" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                                        <div class="card product-card">
+                        <img src="prodimgs/TMITM_1151026_02_215526.JPG" class="card-img-top" alt="داك مطهر 1.5لتر" style="transform: scale(1.1); filter: brightness(1.05);">
+                        <div class="card-body">
+                            <h5 class="card-title">داك مطهر 1.5لتر</h5>
+                            <p class="card-text">داك مطهر 1.5 ليتر مشكل</p>
+                            <p class="product-price">11.50 SAR</p>
+                            <div class="d-flex justify-content-between">
+                                <a href="product.php?id=1151026" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                            </div>
+                        </div>
+                    </div>
+                            </div>
+        
+        <div class="text-center mt-4">
+            <a href="products.php?top_sales=1" class="btn btn-outline-primary">عرض الكل</a>
+        </div>
+    </div>
+</section>
+
+<!-- Categories Section -->
+<section id="categories" class="mb-5">
+    <div class="container">
+        <h2 class="text-center mb-4">أقسامنا</h2>
+        
+        <div class="row">
+                                <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=07" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/toys.jpg" alt="الباشوات العاب اطفال" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات العاب اطفال</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=53" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/pet.jpg" alt="الباشوات العناية بالحيوانات" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات العناية بالحيوانات</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=47" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/tools.jpg" alt="الباشوات الكترونيات و ادوات كهربائية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات الكترونيات و ادوات كهربائية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=06" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/makeup.jpg" alt="الباشوات تجميل و عناية شخصية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات تجميل و عناية شخصية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=42" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/ramadan.jpg" alt="الباشوات رمضانيات" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات رمضانيات</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=05" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/stationery.jpg" alt="الباشوات قرطاسية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات قرطاسية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=15" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/Medical.jpg" alt="الباشوات لوازم طبية و معقمات" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات لوازم طبية و معقمات</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=46" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/baby.jpg" alt="الباشوات مستلزمات اطفال" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات مستلزمات اطفال</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=01" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/glassware.jpg" alt="الباشوات منزلية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات منزلية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=02" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/cleaning.jpg" alt="الباشوات منظفات وأدوات نظافة" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات منظفات وأدوات نظافة</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=54" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/food.jpg" alt="الباشوات مواد غذائية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات مواد غذائية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=52" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/paper.jpg" alt="الباشوات ورقيات و بلاستيك استهلاكية" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>الباشوات ورقيات و بلاستيك استهلاكية</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <a href="category.php?id=45" class="text-decoration-none">
+                            <div class="category-card">
+                                <img src="uploads/categories/camp.jpg" alt="لوازم رحلات الباشوات" class="img-fluid">
+                                <div class="category-overlay">
+                                    <h4>لوازم رحلات الباشوات</h4>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                            </div>
+    </div>
+</section>
+
+<!-- Featured Products Section -->
+<section id="featured-products" class="mb-5 bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">منتجات مميزة</h2>
+        
+        <div class="row">
+                                <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1020201_01_540464.JPG" class="card-img-top" alt=" مناديل أونو مطبخ 45سم">
+                            <div class="card-body">
+                                <h5 class="card-title"> مناديل أونو مطبخ 45سم</h5>
+                                <p class="card-text">مناديل أونو مطبخ 21*28سم 45 شيت  3*8</p>
+                                <p class="product-price">11.50 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1020201" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1049013_02_323088.JPG" class="card-img-top" alt=" أكياس نفايات 55جالون">
+                            <div class="card-body">
+                                <h5 class="card-title"> أكياس نفايات 55جالون</h5>
+                                <p class="card-text">أكياس نفايات / 55 جالون / 1.400كجم</p>
+                                <p class="product-price">11.50 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1049013" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1084429_02_213733.JPG" class="card-img-top" alt="مفارش سفرة">
+                            <div class="card-body">
+                                <h5 class="card-title">مفارش سفرة</h5>
+                                <p class="card-text">مفارش سفرة ملون 1*5*20 ربطة</p>
+                                <p class="product-price">11.50 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1084429" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1084987_198120.JPG" class="card-img-top" alt="أكياس نايلون">
+                            <div class="card-body">
+                                <h5 class="card-title">أكياس نايلون</h5>
+                                <p class="card-text">أكياس نايلون لحفظ الطعام مقاس 8*50 ...</p>
+                                <p class="product-price">3.45 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1084987" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1084988_01_323042.JPG" class="card-img-top" alt=" أكياس نايلون مقاس 10">
+                            <div class="card-body">
+                                <h5 class="card-title"> أكياس نايلون مقاس 10</h5>
+                                <p class="card-text">أكياس نايلون لحفظ الطعام مقاس 10*50...</p>
+                                <p class="product-price">3.45 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1084988" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="col-lg-4 col-md-6">
+                        <div class="card product-card h-100">
+                            <img src="prodimgs/TMITM_1107456_01_280324.JPG" class="card-img-top" alt="الكلاين بطارين AA">
+                            <div class="card-body">
+                                <h5 class="card-title">الكلاين بطارين AA</h5>
+                                <p class="card-text"></p>
+                                <p class="product-price">9.20 SAR</p>
+                            </div>
+                            <div class="card-footer bg-white border-top-0">
+                                <div class="d-flex justify-content-between">
+                                    <a href="product.php?id=1107456" class="btn btn-outline-primary btn-sm">عرض التفاصيل</a>
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                            </div>
+        
+        <div class="text-center mt-4">
+            <a href="products.php?featured=1" class="btn btn-outline-primary">عرض الكل</a>
+        </div>
+    </div>
+</section>
+
+<!-- Customer Feedback Section -->
+<section id="testimonials" class="mb-5">
+    <div class="container">
+        <h2 class="text-center mb-4">آراء العملاء</h2>
+        
+        <div class="row">
+                                <div class="col-md-4">
+                        <div class="testimonial-card h-100">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>                            </div>
+                            <p class="testimonial-text">"Great products at affordable prices! Will definitely shop here again."</p>
+                            <p class="testimonial-author">- Ahmed Mohammed</p>
+                            <small class="text-muted">2025/03/12</small>
+                        </div>
+                    </div>
+                                        <div class="col-md-4">
+                        <div class="testimonial-card h-100">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>                            </div>
+                            <p class="testimonial-text">"I love the variety of products available. The kitchen utensils are particularly good quality."</p>
+                            <p class="testimonial-author">- Sara Abdullah</p>
+                            <small class="text-muted">2025/03/12</small>
+                        </div>
+                    </div>
+                                        <div class="col-md-4">
+                        <div class="testimonial-card h-100">
+                            <div class="testimonial-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>                            </div>
+                            <p class="testimonial-text">"Fast delivery and excellent customer service. However, one item was missing from my order."</p>
+                            <p class="testimonial-author">- Mohammed Ali</p>
+                            <small class="text-muted">2025/03/12</small>
+                        </div>
+                    </div>
+                            </div>
+    </div>
+</section>
+
+<!-- Partners Section -->
+<section class="partners-section py-5 bg-light">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-md-8 mx-auto text-center">
+                <h2 class="section-title">شركاؤنا</h2>
+                <p class="section-description">شركاؤنا الموثوق بهم الذين نعمل معهم.</p>
+            </div>
+        </div>
+        
+                <div class="row">
+            <div class="col-12">
+                <div class="partner-carousel owl-carousel">
+                                        <div class="partner-item text-center">
+                        <a href="https://storehub.store/" 
+                           target="_blank"
+                           class="d-block p-3">
+                            <img src="assets/img/partners/partner_1741813003_1048.png" 
+                                 alt="storehub.store"
+                                 class="img-fluid mb-3 partner-logo">
+                            <h5 class="partner-name">storehub.store</h5>
+                        </a>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+        
+        <div class="row mt-4">
+            <div class="col-12 text-center">
+                <a href="partners.php" class="btn btn-outline-primary">عرض جميع الشركاء</a>
+            </div>
+        </div>
+            </div>
+</section>
+
+<!-- Initialize Owl Carousel for Partners -->
+<script>
+    $(document).ready(function(){
+        $('.partner-carousel').owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: true,
+            dots: false,
+            autoplay: true,
+            autoplayTimeout: 5000,
+            autoplayHoverPause: true,
+            responsive:{
+                0:{
+                    items: 1
+                },
+                576:{
+                    items: 2
+                },
+                768:{
+                    items: 3
+                },
+                992:{
+                    items: 4
+                }
+            },
+            navText: [
+                '<i class="fas fa-chevron-left"></i>',
+                '<i class="fas fa-chevron-right"></i>'
+            ]
+        });
+    });
+</script>
+
+<!-- Custom CSS for partner section -->
+<style>
+    .partner-item {
+        transition: transform 0.3s ease;
+    }
+    
+    .partner-item:hover {
+        transform: translateY(-5px);
+    }
+    
+    .partner-logo {
+        height: 100px;
+        object-fit: contain;
+    }
+    
+    .partner-carousel .owl-nav button {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #fff !important;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    
+    .partner-carousel .owl-nav button.owl-prev {
+        left: -20px;
+    }
+    
+    .partner-carousel .owl-nav button.owl-next {
+        right: -20px;
+    }
+</style>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-light mt-5 pt-5">
+        <div class="container">
+            <div class="row">
+                <!-- Company Info -->
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">عن متجر الباشاوات</h5>
+                    <p>متجر الباشاوات  متخصص في توفير منتجات منزلية عالية الجودة بأسعار مناسبة منذ عام 2003. نحن نقدم مجموعة واسعة من المنتجات لتلبية احتياجاتك اليومية.</p>
+                    <div class="social-icons mt-3">
+                        <a href="https://www.snapchat.com/add/bashawat.jeddah" class="text-light me-2"><i class="fab fa-snapchat"></i></a>
+                        <a href="https://www.tiktok.com/@albashawat.jeddahh" class="text-light me-2"><i class="fab fa-tiktok"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a> -->
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a> -->
+                        <a href="https://www.instagram.com/albashawat.jeddah" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                        <!-- <a href="#" class="text-light me-3"><i class="fab fa-twitter"></i></a> -->
+                        <!-- <a href="#" class="text-light"><i class="fab fa-whatsapp"></i></a> -->
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.php" class="text-light">الرئيسية</a></li>
+                        <li class="mb-2"><a href="products.php" class="text-light">المنتجات</a></li>
+                        <li class="mb-2"><a href="about.php" class="text-light">من نحن</a></li>
+                        <li class="mb-2"><a href="contact.php" class="text-light">اتصل بنا</a></li>
+                        <li class="mb-2"><a href="privacy.php" class="text-light">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="col-md-5 mb-4">
+                    <h5 class="mb-3">معلومات الاتصال</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i> 
+                            سوق الدراجة - شارع الستين -  جدة ، المملكة العربية السعودية                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone me-2"></i> 
+                            <a href="tel:+966-12-657-6746 " class="text-light">966-12-657-6746 </a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2"></i> 
+                            <a href="mailto:care@bashawat.com.sa" class="text-light">care@bashawat.com.sa </a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-clock me-2"></i> 
+                            ساعات العمل: السبت - الخميس 9:00 ص - 1:00 ليلا - الجمعة 4.00 عصرا - 1:00 ليلا                        </li>
+                    </ul>
+                    
+                    <!-- Store Location Map -->
+                    <div class="mt-3">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d927.6558245625599!2d39.1844565!3d21.5684229!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d05abc5ccae1%3A0xdecba1677bb6d16f!2sAl%20Bashawat!5e0!3m2!1sen!2ssa!4v1709735264553!5m2!1sen!2ssa" 
+                            width="100%" 
+                            height="150" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="row border-top border-secondary pt-4 pb-3 mt-3">
+                <div class="col-md-6">
+                    <p class="mb-0">
+                        &copy; 2026 جميع الحقوق محفوظة لمتجر الباشاوات                    </p>
+                </div>
+                
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">
+                        
+                    منذ 2003  |
+                                        </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    
+    <!-- Additional JS for specific pages -->
+    </body>
+</html>  

@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env
+.env
+.env.*
+
+# Temporary
+*.tmp
+*.temp
+
+# Optional: local preview cache
+.opencode/
+
+# Scrape/temp working files (keep only the live site + docs)
+scripts/*.html
+scripts/catalog.json
+scripts/all-catalog.json
+scripts/count-price.js
+scripts/download-*.js
+scripts/ig-covers.js
+scripts/scrape-*.js
+scripts/search-products.js
+scripts/verify-mapping.js
+scripts/cat*.html
+scripts/D*.html
+scripts/DI*.html
+scripts/DJ*.html
+scripts/DQ*.html
+scripts/DS*.html
+scripts/DZ*.html
+
+scripts/all-products.js
+
+scripts/all-products.js
