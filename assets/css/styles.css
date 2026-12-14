@@ -277,9 +277,9 @@ body::before {
 .ticker-item { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 500; }
 .ticker-item .i { width: 15px; height: 15px; opacity: .8; }
 .ticker .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--gold-soft); }
-@keyframes ticker { to { transform: translateX(50%); } }
+@keyframes ticker { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 [dir="rtl"] .ticker-track { animation-name: ticker-rtl; }
-@keyframes ticker-rtl { to { transform: translateX(-50%); } }
+@keyframes ticker-rtl { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 
 /* ---------- hero ---------- */
 .hero { position: relative; padding: clamp(34px, 5vw, 68px) 0 clamp(50px, 6vw, 86px); overflow: hidden; }
